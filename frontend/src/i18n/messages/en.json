@@ -1,0 +1,138 @@
+{
+  "header": {
+    "logo": "IO-TECH",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "team": "Team",
+      "clients": "Clients",
+      "contact": "Contact"
+    },
+    "services": {
+      "web-development": "Web Development",
+      "mobile-development": "Mobile Development",
+      "digital-marketing": "Digital Marketing"
+    },
+    "search": {
+      "placeholder": "Search services and team..."
+    }
+  },
+  "hero": {
+    "slide1": {
+      "title": "Digital Innovation",
+      "subtitle": "Leading Technology Solutions",
+      "description": "Transform your business with cutting-edge technology and innovative digital solutions."
+    },
+    "slide2": {
+      "title": "Expert Team",
+      "subtitle": "Professional Excellence",
+      "description": "Work with industry experts who bring years of experience and proven results."
+    },
+    "slide3": {
+      "title": "Global Reach",
+      "subtitle": "Worldwide Success",
+      "description": "Join thousands of satisfied clients across the globe who trust our solutions."
+    },
+    "cta": {
+      "primary": "Get Started",
+      "secondary": "Learn More"
+    }
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Meet the experts who make innovation possible",
+    "members": {
+      "john": {
+        "name": "John Doe",
+        "role": "CEO & Founder",
+        "bio": "Visionary leader with 15+ years in tech innovation."
+      },
+      "jane": {
+        "name": "Jane Smith",
+        "role": "CTO",
+        "bio": "Technical expert specializing in scalable solutions."
+      },
+      "mike": {
+        "name": "Mike Johnson",
+        "role": "Lead Developer",
+        "bio": "Full-stack developer with expertise in modern frameworks."
+      }
+    }
+  },
+  "clients": {
+    "title": "Our Clients",
+    "subtitle": "Trusted by leading companies worldwide",
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "techcorp": {
+        "text": "IO-Tech delivered exceptional results that exceeded our expectations. Their team is professional and innovative.",
+        "author": "Sarah Wilson",
+        "position": "CEO, TechCorp"
+      },
+      "startupx": {
+        "text": "The mobile app they built for us has been a game-changer for our business. Highly recommended!",
+        "author": "David Brown",
+        "position": "Founder, StartupX"
+      },
+      "megaretail": {
+        "text": "Their digital marketing strategy increased our online presence by 300%. Amazing results!",
+        "author": "Lisa Chen",
+        "position": "Marketing Director, MegaRetail"
+      }
+    }
+  },
+  "footer": {
+    "company": {
+      "name": "IO-TECH",
+      "description": "Leading technology company providing innovative digital solutions for businesses worldwide.",
+      "address": "123 Tech Street, Digital City, DC 12345",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@io-tech.com"
+    },
+    "sections": {
+      "services": {
+        "title": "Services",
+        "web": "Web Development",
+        "mobile": "Mobile Development",
+        "marketing": "Digital Marketing",
+        "consulting": "IT Consulting"
+      },
+      "company": {
+        "title": "Company",
+        "about": "About Us",
+        "team": "Our Team",
+        "careers": "Careers",
+        "contact": "Contact"
+      },
+      "resources": {
+        "title": "Resources",
+        "blog": "Blog",
+        "case-studies": "Case Studies",
+        "help": "Help Center",
+        "privacy": "Privacy Policy"
+      }
+    },
+    "subscription": {
+      "title": "Stay Updated",
+      "description": "Get the latest news and updates from our team.",
+      "placeholder": "Enter your email address",
+      "submit": "Subscribe",
+      "submitting": "Subscribing...",
+      "validation": {
+        "email": "Please enter a valid email address",
+        "required": "Email is required"
+      },
+      "messages": {
+        "success": "Successfully subscribed! Thank you for joining our newsletter.",
+        "error": "Something went wrong. Please try again later.",
+        "duplicate": "This email is already subscribed to our newsletter."
+      }
+    },
+    "copyright": "All rights reserved.",
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    }
+  }
+}

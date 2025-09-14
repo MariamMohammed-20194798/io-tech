@@ -2,12 +2,11 @@
 import Image from 'next/image';
 import { mediaUrl } from '@/lib/media';
 
-export default function Hero({
-  service,
-}: {
-  service: {
+interface HeroProps {
+  service?: {
     attributes: {
       title: string;
+      description?: string;
       heroMedia: {
         data: {
           attributes: {
@@ -19,29 +18,27 @@ export default function Hero({
     };
   };
   locale: 'en' | 'ar';
-}) {
-  if (!service || !service.attributes) return null;
-  const media = service.attributes.heroMedia?.data?.[0];
-  if (!media)
-    return (
-      <section>
-        <h1>{service.attributes.title}</h1>
-      </section>
-    );
+}
 
-  const mime = media.attributes.mime as string;
-  const url = mediaUrl(media.attributes.url);
+export default function Hero({ service, locale }: HeroProps) {
+  const backgroundImage = service?.attributes?.heroMedia?.data?.[0];
+  const backgroundUrl = backgroundImage
+    ? mediaUrl(backgroundImage.attributes.url)
+    : '/image.png.jpg';
 
   return (
-    <section>
-      {mime.startsWith('video/') ? (
-        <video autoPlay muted loop playsInline style={{ width: '100%', height: 'auto' }}>
-          <source src={url} type={mime} />
-        </video>
-      ) : (
-        <Image src={url} alt={service.attributes.title} width={1600} height={900} />
-      )}
-      <h1>{service.attributes.title}</h1>
+    <section className="relative min-h-screen bg-gradient-to-r from-black/70 to-transparent">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src={backgroundUrl}
+          alt="Hero Background"
+          fill
+          className="object-cover"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-transparent" />
+      </div>
     </section>
   );
 }

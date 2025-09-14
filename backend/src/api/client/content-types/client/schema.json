@@ -24,7 +24,7 @@
       },
       "required": true
     },
-    "logo": {
+    "avatar": {
       "type": "media",
       "pluginOptions": {
         "i18n": {
@@ -47,7 +47,15 @@
         }
       }
     },
-    "caseStudyUrl": {
+    "role": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "company": {
       "type": "string",
       "pluginOptions": {
         "i18n": {

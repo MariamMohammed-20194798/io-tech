@@ -1,8 +1,8 @@
-import HeaderNavigation from '@/components/Header/Header';
+import Header from '@/components/Header/Header';
 import Hero from '@/components/Hero/Hero';
 import Team from '@/components/Team/Team';
-import Clients from '@/components/Clients/Clients';
-// import Footer from '@/components/Footer/Footer';
+import Testimonials from '@/components/Testimonials/Testimonials';
+import Footer from '@/components/Footer/Footer';
 import { strapiGet } from '@/lib/strapi';
 
 export default async function Home({
@@ -30,16 +30,16 @@ export default async function Home({
 
   const clients = await strapiGet('clients', {
     locale,
-    populate: { logo: true },
+    populate: { avatar: true },
   });
 
   return (
     <>
-      <HeaderNavigation services={services.data ?? []} locale={locale} />
+      <Header locale={locale} />
       <Hero service={services.data?.[0]} locale={locale} />
       <Team team={team.data ?? []} />
-      <Clients clients={clients.data ?? []} />
-      {/* <Footer locale={locale} /> */}
+      <Testimonials locale={locale} clients={clients.data ?? []} />
+      <Footer locale={locale} />
     </>
   );
 }

@@ -3,15 +3,53 @@
     "logo": "IO-TECH",
     "nav": {
       "home": "Home",
+      "about": "About us",
       "services": "Services",
-      "team": "Team",
-      "clients": "Clients",
-      "contact": "Contact"
+      "team": "Our Team",
+      "blogs": "Blogs",
+      "contact": "Contact Us"
+    },
+    "language": {
+      "en": "En",
+      "ar": "Ar",
+      "current": "English"
+    },
+    "cta": {
+      "book": "Book Appointment"
     },
     "services": {
-      "web-development": "Web Development",
-      "mobile-development": "Mobile Development",
-      "digital-marketing": "Digital Marketing"
+      "categories": {
+        "legal": "Legal Services",
+        "business": "Business Services",
+        "corporate": "Corporate Services",
+        "specialized": "Specialized Services"
+      },
+      "legal": {
+        "consultation": "Legal Consultation Services",
+        "foreign-investment": "Foreign Investment Services",
+        "contracts": "Contracts",
+        "notarization": "Notarization",
+        "insurance": "Insurance",
+        "defense": "Defense in All Cases"
+      },
+      "business": {
+        "banks": "Banks and Financial Institutions",
+        "corporate-governance": "Corporate Governance Services",
+        "liquidation": "Companies Liquidation",
+        "regulations": "Internal Regulations for Companies"
+      },
+      "corporate": {
+        "companies-institutions": "Services for Companies and Institutions",
+        "arbitration": "Arbitration",
+        "intellectual-property": "Intellectual Property",
+        "restructuring": "Corporate Restructuring and Reorganization"
+      },
+      "specialized": {
+        "establishing": "Establishing National and Foreign Companies",
+        "agencies": "Commercial Agencies",
+        "vision-2030": "Supporting Vision 2030",
+        "estates": "Estates"
+      }
     },
     "search": {
       "placeholder": "Search services and team..."
@@ -63,76 +101,77 @@
     "title": "Our Clients",
     "subtitle": "Trusted by leading companies worldwide",
     "testimonials": {
-      "title": "What Our Clients Say",
-      "techcorp": {
+      "title": "What our clients are saying",
+      "description": "Our clients range from individual investors, to local, international as well as fortune 500 companies. Our clients range from individual investors, to local, international as well as fortune 500 companies.",
+      "testimonial1": {
+        "text": "With the help of the hospitable staff of Al Safar and Partners I was able to get my work done without any hassle. The help I received helped me a great deal to overcome the issues that I faced. I was always updated about my case and my queries never went unanswered.",
+        "author": "Mohammed Saif",
+        "position": "CEO/Company"
+      },
+      "testimonial2": {
         "text": "IO-Tech delivered exceptional results that exceeded our expectations. Their team is professional and innovative.",
         "author": "Sarah Wilson",
         "position": "CEO, TechCorp"
       },
-      "startupx": {
+      "testimonial3": {
         "text": "The mobile app they built for us has been a game-changer for our business. Highly recommended!",
         "author": "David Brown",
         "position": "Founder, StartupX"
-      },
-      "megaretail": {
-        "text": "Their digital marketing strategy increased our online presence by 300%. Amazing results!",
-        "author": "Lisa Chen",
-        "position": "Marketing Director, MegaRetail"
       }
     }
   },
+  "Services": {
+    "title": "Our Services",
+    "description": "Discover our comprehensive range of technology services designed to help your business thrive in the digital age.",
+    "readMore": "Read More"
+  },
+  "Service": {
+    "title": "Service Details",
+    "backToServices": "Back to Services"
+  },
   "footer": {
-    "company": {
-      "name": "IO-TECH",
-      "description": "Leading technology company providing innovative digital solutions for businesses worldwide.",
-      "address": "123 Tech Street, Digital City, DC 12345",
-      "phone": "+1 (555) 123-4567",
-      "email": "info@io-tech.com"
-    },
-    "sections": {
-      "services": {
-        "title": "Services",
-        "web": "Web Development",
-        "mobile": "Mobile Development",
-        "marketing": "Digital Marketing",
-        "consulting": "IT Consulting"
-      },
-      "company": {
-        "title": "Company",
-        "about": "About Us",
-        "team": "Our Team",
-        "careers": "Careers",
-        "contact": "Contact"
-      },
-      "resources": {
-        "title": "Resources",
-        "blog": "Blog",
-        "case-studies": "Case Studies",
-        "help": "Help Center",
-        "privacy": "Privacy Policy"
-      }
-    },
     "subscription": {
       "title": "Stay Updated",
-      "description": "Get the latest news and updates from our team.",
-      "placeholder": "Enter your email address",
+      "description": "Subscribe to our newsletter for the latest updates and insights",
+      "email": "Enter your email address",
       "submit": "Subscribe",
-      "submitting": "Subscribing...",
-      "validation": {
-        "email": "Please enter a valid email address",
-        "required": "Email is required"
-      },
-      "messages": {
-        "success": "Successfully subscribed! Thank you for joining our newsletter.",
-        "error": "Something went wrong. Please try again later.",
-        "duplicate": "This email is already subscribed to our newsletter."
-      }
+      "success": "Thank you for subscribing!",
+      "error": "Failed to subscribe. Please try again.",
+      "duplicate": "This email is already subscribed",
+      "invalid": "Please enter a valid email address"
     },
-    "copyright": "All rights reserved.",
+    "quickLinks": {
+      "title": "Quick Links",
+      "about": "About Us",
+      "services": "Our Services",
+      "team": "Our Team",
+      "contact": "Contact Us",
+      "blog": "Blog",
+      "careers": "Careers"
+    },
     "legal": {
+      "title": "Legal",
       "privacy": "Privacy Policy",
       "terms": "Terms of Service",
-      "cookies": "Cookie Policy"
-    }
+      "cookies": "Cookie Policy",
+      "disclaimer": "Disclaimer"
+    },
+    "contact": {
+      "title": "Contact Info",
+      "address": "123 Business Street, City, Country",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@io-tech.com",
+      "hours": "Mon-Fri: 9AM-6PM"
+    },
+    "social": {
+      "title": "Follow Us",
+      "facebook": "Facebook",
+      "twitter": "Twitter",
+      "linkedin": "LinkedIn",
+      "instagram": "Instagram",
+      "youtube": "YouTube"
+    },
+    "copyright": "© 2024 IO-TECH. All rights reserved.",
+    "poweredBy": "Powered by innovation"
   }
 }
